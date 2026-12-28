@@ -10,5 +10,5 @@ export function formatAmount(cents, currency = "USD") {
 
 /** Writes a due date such as "2026-03-01" as "Mar 1, 2026". */
 export function formatDueDate(date) {
-  return new Date(date).toLocaleDateString("en-US", { dateStyle: "medium" });
+  return new Date(date).toLocaleDateString("en-US", { dateStyle: "medium", timeZone: "UTC" });
 }
